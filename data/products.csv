@@ -1,0 +1,16 @@
+product_id,product_name,category,purchase_price,selling_price,stock_qty,reorder_level
+P001,Camphor,Puja Essentials,70,95,40,10
+P002,Incense Sticks,Puja Essentials,25,35,80,20
+P003,Cotton Wicks,Puja Essentials,15,25,60,15
+P004,Brass Diya,Puja Utensils,120,180,18,5
+P005,Roli Powder,Puja Essentials,20,30,45,10
+P006,Kumkum,Puja Essentials,18,28,50,12
+P007,Ghee Diya,Lighting,40,60,25,8
+P008,Brass Bell,Puja Utensils,150,220,12,4
+P009,Dhoop Sticks,Puja Essentials,30,45,35,10
+P010,Kalawa,Religious Threads,10,18,100,25
+P011,Small Idol,Idols,200,300,8,3
+P012,Puja Thali,Puja Utensils,90,140,14,5
+P013,Matchbox,Daily Essentials,3,5,70,20
+P014,Oil Lamp,Lighting,55,85,20,6
+P015,Flower Garland,Puja Essentials,35,55,16,5
